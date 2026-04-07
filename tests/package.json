@@ -1,0 +1,11 @@
+{
+  "name": "fittrack-tests",
+  "version": "1.0.0",
+  "description": "Jest test suite for FitTrack pure logic functions",
+  "scripts": {
+    "test": "jest --verbose"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
